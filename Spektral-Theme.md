@@ -1,5 +1,3 @@
-# Spektral Theme
-
 This repository explains how to modify the theme of Spektral. The theming system is quite complex, but very powerful. You can change pretty much everything about how the UI is drawn.
 
 Spektral's theme is defined with JSON files, you can find the complete default theme in the `theme` folder of this repository. The default theme is written in [HJSON](https://hjson.github.io/), which is a more human readable version of JSON. Use the `theme.schema.json` for all the allowed fields, or use the [reference](#spektral-theme-structure) below.

@@ -50,6 +50,16 @@ When modifying an existing theme:
 6. **Test the result in Spektral.** Open the theme in Spektral by going to the settings tab, and locating the "Theme" section. Clicking on "Theme" will open a file browser, choose the main `theme.json` file. After making a change, click 'Reload Theme'.
 7. **Compile the theme to a single file.** You can compile the entire folder of files into a single json file using this utility: https://kaixo.store/compile-theme
 
+### Example
+
+Here's a step by step example how to change an existing theme. Let's imagine you want to change the font of Spektral:
+
+1. First, download the `clean` or `classic` folder, depending on which theme you want to start from.
+2. Locate the thing you want to change, in this case you can easily just swap out `font.ttf`. And you might want to change the font size in `components/font.json` as well.
+3. Open Spektral and go to the settings tab, here you can load the main `theme.json` to check that it works.
+4. When you're satisfied with your updated theme, you can compile it down to a single json file, making it easier to share around: https://kaixo.store/compile-theme
+
+
 ## **Shared conventions**
 
 ### **Theme variables**
